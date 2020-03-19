@@ -11,6 +11,7 @@
    - Keys `systemsettings.exe`, `explorer.exe`, `LogonUI.exe` may not exist or not have the keys if you didn't install hook for them
 7. Reboot. Your system should boot properly now
 8. You can completely remove the software by deleting `%windir%\system32\SecureUxTheme.dll`, or just clicking Uninstall in the installer
+9. If you think you encountered a bug (so it wasn't just your AV deleting the dll or something out of my control) I'd like to ask you to post an issue.
 
 For simplicity I also made a gif on performing steps 2 to 7 (inclusive):
 
