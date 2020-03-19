@@ -15,4 +15,4 @@
 
 For simplicity I also made a gif on performing steps 2 to 7 (inclusive):
 
-![Recovery](https://raw.githubusercontent.com/namazso/SecureUxTheme/master/resources/recovery.gif)
+![recovery](https://user-images.githubusercontent.com/8676443/77123041-5fbe1c80-6a3f-11ea-8c7a-90ff6a8ef3b3.gif)
