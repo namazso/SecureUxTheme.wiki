@@ -13,6 +13,6 @@
 8. You can completely remove the software by deleting `%windir%\system32\SecureUxTheme.dll`, or just clicking Uninstall in the installer
 9. If you think you encountered a bug (so it wasn't just your AV deleting the dll or something out of my control) I'd like to ask you to post an issue.
 
-For simplicity I also made a gif on performing steps 2 to 7 (inclusive):
+For simplicity I also made a gif on performing steps 2 to 8 (inclusive):
 
 ![recovery](https://user-images.githubusercontent.com/8676443/77123041-5fbe1c80-6a3f-11ea-8c7a-90ff6a8ef3b3.gif)
