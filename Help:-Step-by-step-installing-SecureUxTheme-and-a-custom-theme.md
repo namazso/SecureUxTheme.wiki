@@ -3,7 +3,7 @@
 
    ![image](https://user-images.githubusercontent.com/8676443/90858020-99e07100-e385-11ea-9e52-f2014a392945.png)
 2. _**Reboot**_
-3. Get a theme, copy the .theme(s) and files next to it into `C:\Windows\Resources\Themes` (or wherever your Windows is installed)
+3. Get a theme, copy the .theme(s) and files next to it into `%WINDIR%\Resources\Themes` (Default: `C:\Windows\Resources\Themes`)
 4. Start ThemeTool **as Administrator**
 5. Select your theme
 
